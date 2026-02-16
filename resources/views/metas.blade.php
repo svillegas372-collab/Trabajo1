@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+    
     <title>Mi Perfil</title>
     <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
 </head>
@@ -21,4 +22,8 @@
 <body>
 
 </body>
+<footer class="footer">
+    <p>Proyecto Laravel UNAB - 2026</p>
+</footer>
+
 </html>

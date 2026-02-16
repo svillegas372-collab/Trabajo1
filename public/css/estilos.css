@@ -87,3 +87,9 @@ p {
         margin: 8px 0;
     }
 }
+
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    color: gray;
+}

@@ -25,4 +25,8 @@
 
 
 </body>
+<footer class="footer">
+    <p>Proyecto Laravel UNAB - 2026</p>
+</footer>
+
 </html>
