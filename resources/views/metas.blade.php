@@ -7,12 +7,12 @@
 <body>
 
 <h1>Mi Perfil</h1>
-<p>Nombre: Juan Pérez</p>
-<p>Estudiante de Ingeniería de Sistemas</p>
+<p>Graduarme de Ingeniería</p>
+<p>Ser desarrollador backend</p>
+<p>Trabajar en tecnología</p>
 
 <a href="/perfil/intereses">Intereses</a>
 <a href="/perfil/habilidades">Habilidades</a>
-<a href="/perfil/metas">Metas</a>
 
 </body>
 </html>
