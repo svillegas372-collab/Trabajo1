@@ -52,6 +52,9 @@ Sigue los siguientes pasos para instalar el proyecto en tu computador:
    ```bash
    git clone https://github.com/TU_USUARIO/mi-perfil-laravel.git
 
+2. composer install
+3. php artisan serve
+
 
 ## 🧠 Conclusiones
 
