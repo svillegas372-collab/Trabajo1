@@ -4,15 +4,21 @@
     <title>Mi Perfil</title>
     <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
 </head>
+<header>
+    <div class="card">
+    <h1>Mis Intereses</h1>
+    <p>Programación, videojuegos, inteligencia artificial.</p>
+</div>
+
+    <nav class="menu">
+        <a href="/perfil">Perfil</a>
+        <a href="/perfil/intereses">Intereses</a>
+        <a href="/perfil/habilidades">Habilidades</a>
+        <a href="/perfil/metas">Metas</a>
+    </nav>
+</header>
+
 <body>
-
-<h1>Mis intereses</h1>
-<p>Programación</p>
-<p>Baloncesto</p>
-
-<a href="/perfil/intereses">Perfil</a>
-<a href="/perfil/habilidades">Habilidades</a>
-<a href="/perfil/metas">Metas</a>
 
 </body>
 </html>
